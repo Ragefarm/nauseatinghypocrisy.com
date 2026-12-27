@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.wrangler/
+node_modules/
+.claude/settings.local.json

@@ -1,0 +1,38 @@
+{
+  "first_trade_year": 2026,
+  "rules": {
+    "stock_ban_trader": {
+      "label": "Bought stock after backing a stock-trading ban",
+      "short": "Ban backer, stock buyer",
+      "description": "The member sponsored or cosponsored a bill to ban or restrict stock trading by members of Congress, and afterward reported buying individual stock on a Periodic Transaction Report. One finding per reported purchase with a transaction date after the day the member signed on to the bill. Sales are not counted, since selling is consistent with divesting. Reports cover the member, spouse and dependent children, as the STOCK Act requires.",
+      "chambers": "House only for now. Senate transaction reports are not yet ingested.",
+      "bills": [
+        "hr396", "hr1908", "hr3182", "hr3388", "hr4890", "hr5106", "hr6731",
+        "hr7008", "hr10199", "hr11142", "hr11235", "hr11236",
+        "s1498", "s1879", "s3201", "s3649", "s4134", "s5910", "s6024", "s6058"
+      ],
+      "title_check": "stock|securit|trust|trading"
+    },
+    "term_limit_overstay": {
+      "label": "Backs a term limit they have already passed",
+      "short": "Past their own term limit",
+      "description": "The member sponsored or cosponsored H.J.Res.12 or S.J.Res.1, the constitutional amendment limiting service to three House terms or two Senate terms, while already serving beyond that limit in their own chamber. Terms are counted the way the amendment counts them: a partial House term counts only if longer than one year, a partial Senate term only if longer than three years. Note that the amendment's own text exempts terms that began before ratification, so it would not legally bar these members. One finding per member.",
+      "chambers": "House and Senate.",
+      "bills": ["hjres12", "sjres1"],
+      "house_limit": 3,
+      "senate_limit": 2
+    },
+    "nay_on_own_bill": {
+      "label": "Voted against a bill they cosponsored",
+      "short": "Nay on own bill",
+      "description": "The member voted Nay on final passage of a bill or resolution that they had sponsored or cosponsored before the vote and had not withdrawn from. Because a bill can be rewritten before it reaches the floor, a vote is counted only when at least two-thirds of the bill's own sponsors and cosponsors who voted still voted Yea. If its backers abandoned it in larger numbers than that, the vote is treated as a changed bill and nobody is flagged. Each finding links to both the bill and the roll call. One finding per vote.",
+      "chambers": "House and Senate."
+    },
+    "curated": {
+      "label": "Reviewed incident",
+      "short": "Reviewed incident",
+      "description": "A documented case where a member's stated position and a later action contradict each other. Each entry requires two public sources, one for the stated position and one for the contrary action, and is added only after editorial review through a public pull request. These are the only findings on the site that involve human judgment.",
+      "chambers": "House and Senate."
+    }
+  }
+}

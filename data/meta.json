@@ -1,0 +1,160 @@
+{
+ "generated": "2026-12-27",
+ "congress": 119,
+ "members": 537,
+ "votes_through": "2026-12-21",
+ "rollcalls": 1742,
+ "first_trade_year": 2026,
+ "disclosures": {
+  "ptr_filings": 515,
+  "ptr_unreadable": 73,
+  "annual_filings": 424,
+  "annual_unreadable": 41
+ },
+ "rules": {
+  "stock_ban_trader": {
+   "label": "Bought stock after backing a stock-trading ban",
+   "short": "Ban backer, stock buyer",
+   "description": "The member sponsored or cosponsored a bill to ban or restrict stock trading by members of Congress, and afterward reported buying individual stock on a Periodic Transaction Report. One finding per reported purchase with a transaction date after the day the member signed on to the bill. Sales are not counted, since selling is consistent with divesting. Reports cover the member, spouse and dependent children, as the STOCK Act requires.",
+   "chambers": "House only for now. Senate transaction reports are not yet ingested."
+  },
+  "term_limit_overstay": {
+   "label": "Backs a term limit they have already passed",
+   "short": "Past their own term limit",
+   "description": "The member sponsored or cosponsored H.J.Res.12 or S.J.Res.1, the constitutional amendment limiting service to three House terms or two Senate terms, while already serving beyond that limit in their own chamber. Terms are counted the way the amendment counts them: a partial House term counts only if longer than one year, a partial Senate term only if longer than three years. Note that the amendment's own text exempts terms that began before ratification, so it would not legally bar these members. One finding per member.",
+   "chambers": "House and Senate."
+  },
+  "nay_on_own_bill": {
+   "label": "Voted against a bill they cosponsored",
+   "short": "Nay on own bill",
+   "description": "The member voted Nay on final passage of a bill or resolution that they had sponsored or cosponsored before the vote and had not withdrawn from. Because a bill can be rewritten before it reaches the floor, a vote is counted only when at least two-thirds of the bill's own sponsors and cosponsors who voted still voted Yea. If its backers abandoned it in larger numbers than that, the vote is treated as a changed bill and nobody is flagged. Each finding links to both the bill and the roll call. One finding per vote.",
+   "chambers": "House and Senate."
+  },
+  "curated": {
+   "label": "Reviewed incident",
+   "short": "Reviewed incident",
+   "description": "A documented case where a member's stated position and a later action contradict each other. Each entry requires two public sources, one for the stated position and one for the contrary action, and is added only after editorial review through a public pull request. These are the only findings on the site that involve human judgment.",
+   "chambers": "House and Senate."
+  }
+ },
+ "rule_bills": {
+  "stock_ban_trader": [
+   {
+    "label": "H.R. 396",
+    "title": "TRUST in Congress Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/396"
+   },
+   {
+    "label": "H.R. 1908",
+    "title": "End Congressional Stock Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1908"
+   },
+   {
+    "label": "H.R. 3182",
+    "title": "To amend title 5, United States Code, to prohibit Members of Congress and their spouses from trading stock, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3182"
+   },
+   {
+    "label": "H.R. 3388",
+    "title": "Preventing Elected Leaders from Owning Securities and Investments (PELOSI) Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3388"
+   },
+   {
+    "label": "H.R. 4890",
+    "title": "Ending Trading and Holdings in Congressional Stocks (ETHICS) Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4890"
+   },
+   {
+    "label": "H.R. 5106",
+    "title": "Restore Trust in Congress Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5106"
+   },
+   {
+    "label": "H.R. 6731",
+    "title": "Restore Trust in Government Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6731"
+   },
+   {
+    "label": "H.R. 7008",
+    "title": "Stop Insider Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7008"
+   },
+   {
+    "label": "H.R. 10199",
+    "title": "Sell Your Stocks or Step Down Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10199"
+   },
+   {
+    "label": "H.R. 11142",
+    "title": "Stop Insider Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142"
+   },
+   {
+    "label": "H.R. 11235",
+    "title": "Stop Insider Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11235"
+   },
+   {
+    "label": "H.R. 11236",
+    "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11236"
+   },
+   {
+    "label": "S. 1498",
+    "title": "Halting Ownership and Non-Ethical Stock Transactions (HONEST) Act",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1498"
+   },
+   {
+    "label": "S. 1879",
+    "title": "Ban Congressional Stock Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1879"
+   },
+   {
+    "label": "S. 3201",
+    "title": "Good Government Act of 2025",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3201"
+   },
+   {
+    "label": "S. 3649",
+    "title": "Restore Trust in Congress Act",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3649"
+   },
+   {
+    "label": "S. 4134",
+    "title": "Stop Insider Trading Act",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4134"
+   },
+   {
+    "label": "S. 5910",
+    "title": "Preventing Elected Leaders from Owning Securities and Investments (PELOSI) Act",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5910"
+   },
+   {
+    "label": "S. 6024",
+    "title": "A bill to amend chapter 131 of title 5, United States Code, to require certain restrictions on stocks for Members of Congress, the President, the Vice President, the Chief Justice of the United States, Associate Justices of the Supreme Court of the United States, and their spouses and dependents, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6024"
+   },
+   {
+    "label": "S. 6058",
+    "title": "A bill to amend chapter 131 of title 5 to prohibit Members of Congress, the President, the Vice President, Justices of the Supreme Court of the United States, and their spouses and dependents from owning or trading stocks, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6058"
+   }
+  ],
+  "term_limit_overstay": [
+   {
+    "label": "H.J.Res. 12",
+    "title": "Proposing an amendment to the Constitution of the United States to limit the number of terms that a Member of Congress may serve.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/12"
+   },
+   {
+    "label": "S.J.Res. 1",
+    "title": "A joint resolution proposing an amendment to the Constitution of the United States relative to limiting the number of terms that a Member of Congress may serve.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/1"
+   }
+  ],
+  "nay_on_own_bill": [],
+  "curated": []
+ },
+ "findings": 461,
+ "warnings": []
+}
