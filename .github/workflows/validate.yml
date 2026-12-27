@@ -1,0 +1,20 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ["data/curated/**", "scripts/**", "config/**", "static/**"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Curated incidents must have two sources and a reviewer
+        run: python scripts/pipeline.py --validate
+      - name: Site must build from committed data
+        run: python scripts/build.py
